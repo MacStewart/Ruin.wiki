@@ -1,7 +1,7 @@
 ### Market Appraisal
 #####[[Erin Gallagher|https://github.com/ErinCGallagher]]
-#####Mac Stewart
-#####Conor Fitzpatrick
+#####[[Mac Stewart|https://github.com/MacStewart]]
+#####[[Conor Fitzpatrick|https://github.com/conorFitzpatrick]]
 
 ###Brief Statement of Game Concept 
 
