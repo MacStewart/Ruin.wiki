@@ -1,5 +1,5 @@
 ### Market Appraisal
-#####Erin Gallagher
+#####[[Erin Gallagher|https://github.com/ErinCGallagher]]
 #####Mac Stewart
 #####Conor Fitzpatrick
 
